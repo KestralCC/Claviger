@@ -90,7 +90,7 @@ Download the latest Claviger installer from the [GitHub Releases](../../releases
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Claviger.git
+git clone https://github.com/KestralCC/Claviger.git
 cd Claviger
 ```
 
