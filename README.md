@@ -180,9 +180,8 @@ Claviger/
 └── test_app_support.py
 ```
 
-## Screenshots
+## Interface look
 
-Screenshots of Claviger's interface will be added here.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ea4ac4e8-ec80-4082-9a80-98eef0ec93fb" width="32%" alt="Claviger Lock Screen">
