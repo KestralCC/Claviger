@@ -35,7 +35,6 @@ Whether you need to manage website credentials, generate strong passwords, or ke
 - **Master password protection** – Secure access to your personal vault.
 - **Password management** – Store, organize, search, and manage credentials.
 - **Password generator** – Generate strong passwords for your accounts.
-- **Decoy password** – Configure an alternative password that opens a separate decoy vault instead of your real vault.
 - **Modern interface** – A desktop GUI designed for straightforward everyday use.
 - **Theme support** – Customize the application's appearance.
 - **Multilingual interface** – Access the application in supported languages.
