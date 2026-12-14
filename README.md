@@ -192,7 +192,6 @@ Screenshots of Claviger's interface will be added here.
 <p align="center">
   <sub>Lock Screen · Vault Dashboard · Settings</sub>
 </p>
-<!-- Add screenshots inside an assets/screenshots directory. -->
 
 ## Contributing
 
