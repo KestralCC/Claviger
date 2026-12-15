@@ -766,11 +766,9 @@ class Window(QMainWindow):
             return
         dialog = EntryDialog(self, entry, self.vault.all_categories())
         if dialog.exec() and self.vault:
-            saved = dialog.result_entry()
             try:
-                self.vault.put(saved)
-                self.sel_id = saved["id"]
-            except OSError as e:
+                self.sel_id = self.vault.put(dialog.result_entry())["id"]
+            except (core.VaultError, OSError) as e:
                 self.error(e)
             self.refresh()
 
@@ -779,7 +777,7 @@ class Window(QMainWindow):
         if dialog.exec() and self.vault:
             try:
                 name = self.vault.add_category(dialog.name())
-            except OSError as e:
+            except (core.VaultError, OSError) as e:
                 return self.error(e)
             if name:
                 self.mode, self.cat = "cat", name
@@ -790,7 +788,7 @@ class Window(QMainWindow):
         if e and QMessageBox.question(self, tr("delete"), tr("delete_q", name=e["name"])) == QMessageBox.Yes and self.vault:
             try:
                 self.vault.delete(e["id"])
-            except OSError as err:
+            except (core.VaultError, OSError) as err:
                 self.error(err)
             self.sel_id = None
             self.refresh()

@@ -104,3 +104,9 @@ def test_put_ripristina_stato_in_memoria_se_salvataggio_fallisce(v, monkeypatch)
     with pytest.raises(OSError):
         v.put(entry("nuova-password"))
     assert v.entries == previous
+
+
+def test_put_restituisce_la_voce_salvata_con_id(v):
+    saved = v.put(entry("nuova-password-1"))
+    assert saved["id"] and saved in v.entries
+    assert core.Vault.open(PW, v.path).entries[-1]["id"] == saved["id"]

@@ -149,6 +149,7 @@ class Vault:
         except (OSError, VaultError):
             self.entries = previous
             raise
+        return entry  # la copia salvata, con "id" e "changed"
 
     def all_categories(self):
         names = set(self.categories) | {e.get("category", "") for e in self.entries}
